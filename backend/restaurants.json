@@ -465,7 +465,7 @@
         }
       },
       "source": "prixmalin",
-      "website": "www.stackedpancakehouse.ca",
+      "website": "https://www.stackedpancakehouse.ca",
       "place_id": "ChIJycyU67h7Jk0ROHbaOrwABKk"
     },
     {
@@ -1389,7 +1389,6 @@
         "hamburger"
       ],
       "phone": "(819) 723-2738",
-      "website": "1 Rue Principale N, Notre-Dame-du-Nord, QC J0Z 3B0",
       "latitude": 47.593489,
       "longitude": -79.48389,
       "horaires": {
@@ -1561,7 +1560,7 @@
         "soupe"
       ],
       "phone": "(819) 797-2151",
-      "website": "st-hubert.com",
+      "website": "https://st-hubert.com",
       "latitude": 48.242403,
       "longitude": -79.027655,
       "reservation": true,
@@ -1661,7 +1660,7 @@
       "service": [],
       "keywords": [],
       "phone": "(819) 723-2000",
-      "website": "mrsub.ca",
+      "website": "https://mrsub.ca",
       "latitude": 47.593854,
       "longitude": -79.497519,
       "horaires": {
@@ -1709,7 +1708,7 @@
       ],
       "keywords": [],
       "phone": "(819) 762-1234",
-      "website": "subway.com",
+      "website": "https://subway.com",
       "latitude": 48.239653,
       "longitude": -79.026894,
       "horaires": {
@@ -1754,7 +1753,7 @@
       "service": [],
       "keywords": [],
       "phone": "(819) 764-6900",
-      "website": "subway.com",
+      "website": "https://subway.com",
       "latitude": 48.226685,
       "longitude": -79.006217,
       "horaires": {
@@ -1802,7 +1801,7 @@
       ],
       "keywords": [],
       "phone": "(819) 797-3113",
-      "website": "samiyo.ca",
+      "website": "https://samiyo.ca",
       "latitude": 48.242631,
       "longitude": -79.024166,
       "horaires": {
@@ -1847,7 +1846,7 @@
       ],
       "keywords": [],
       "phone": "(819) 762-1111",
-      "website": "pizzapizza.ca",
+      "website": "https://pizzapizza.ca",
       "latitude": 48.241831,
       "longitude": -79.037581,
       "horaires": {
@@ -1948,7 +1947,7 @@
       ],
       "keywords": [],
       "phone": "(866) 454-6644",
-      "website": "toppers-pizza-new-liskeard-store048.securebrygid.com",
+      "website": "https://toppers-pizza-new-liskeard-store048.securebrygid.com",
       "latitude": 47.515062,
       "longitude": -79.671175,
       "horaires": {
@@ -2043,7 +2042,7 @@
       ],
       "keywords": [],
       "phone": "(819) 762-2393",
-      "website": "toujoursmikes.ca",
+      "website": "https://toujoursmikes.ca",
       "reservation": true,
       "reservationInfo": "(819) 762-2393",
       "horaires": {
@@ -2094,7 +2093,7 @@
       ],
       "keywords": [],
       "phone": "(819) 797-0086",
-      "website": "bostonpizza.com",
+      "website": "https://bostonpizza.com",
       "latitude": 48.238861,
       "longitude": -79.020296,
       "reservation": true,
