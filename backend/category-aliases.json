@@ -72,7 +72,8 @@
     "moto",
     "pieces_loisir",
     "yamaha",
-    "arctic-cat"
+    "arctic-cat",
+    "types_vehicules"
   ],
   "machinerie": [
     "tracteur_agricole",
