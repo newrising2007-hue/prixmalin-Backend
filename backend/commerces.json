@@ -45557,7 +45557,9 @@
         "vitre cellulaire",
         "Lucky Mobile",
         "téléphone usagé",
-        "cellulaire reconditionné"
+        "cellulaire reconditionné",
+        "simulateur de course",
+        "borne d'arcade"
       ],
       "keywords_en": [
         "computer",
@@ -45649,7 +45651,9 @@
         "cell phone screen",
         "Lucky Mobile",
         "used phone",
-        "refurbished cell phone"
+        "refurbished cell phone",
+        "racing simulator",
+        "arcade machine"
       ],
       "keywords_es": [
         "computadora",
@@ -45728,19 +45732,21 @@
         "Nintendo Switch",
         "mando",
         "juego",
-        " accesorios de juegos ",
+        "accesorios de juegos",
         "monitores de juegos",
         "rutador",
         "modem",
         "switch de red",
         "wifi",
-        " cables de red ",
+        "cables de red",
         "reparación de celular",
         "pantalla rota",
         "pantalla de celular",
         "Lucky Mobile",
         "teléfono usado",
-        "teléfono celular reacondicionado"
+        "teléfono celular reacondicionado",
+        "simulador de carreras",
+        "máquina de arcade"
       ],
       "keywords_ar": [
         "كمبيوتر",
@@ -45830,7 +45836,9 @@
         "شاشة الهاتف",
         "Lucky Mobile",
         "هاتف مستعمل",
-        "هاتف محمول معيد التجهيز"
+        "هاتف محمول معيد التجهيز",
+        "محاكي سباق",
+        "آلة أركيد"
       ],
       "keywords_zh": [
         "电脑",
@@ -45920,7 +45928,9 @@
         "手机屏幕",
         "Lucky Mobile",
         "二手电话",
-        "翻新手机"
+        "翻新手机",
+        "赛车模拟器",
+        "街机"
       ],
       "address": "140 Av. Principale, Rouyn-Noranda, QC J9X 4P5, Canada",
       "phone": "(819) 277-3004",
